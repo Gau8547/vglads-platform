@@ -3,7 +3,7 @@ import { createRoot } from 'react-dom/client';
 import { configured, supabase } from './supabase';
 import './style.css';
 
-const email = 'gauthamkrishna268@gmail.com';
+const email = 'vglads8547@gmail.com';
 const phone = '8547385662';
 
 function App() {
