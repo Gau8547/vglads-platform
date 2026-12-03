@@ -42,6 +42,7 @@ a {
   position: sticky;
   top: 0;
   background: #090a16ef;
+  -webkit-backdrop-filter: blur(18px);
   backdrop-filter: blur(18px);
   z-index: 10;
 }
@@ -300,32 +301,39 @@ a {
   box-shadow: 0 10px 35px #0008;
 }
 
-/* FIXED VG CIRCLE LOGO */
-
+/* VG CIRCLE LOGO */
 .circle-mark {
   position: absolute;
   left: 0;
   bottom: 45px;
   width: 75px;
   height: 75px;
+  aspect-ratio: 1 / 1;
   border-radius: 50%;
   display: flex;
   flex-direction: row;
   justify-content: center;
   align-items: center;
-  gap: 1px;
+  gap: 0;
+  padding: 0;
+  overflow: hidden;
   white-space: nowrap;
-  overflow: visible;
   background: linear-gradient(135deg, #a56bff, #56cfff);
-  font: 700 30px 'Space Grotesk';
   color: #090914;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1;
   box-shadow: 0 0 45px #9e58ff66;
+  transform: translateZ(0);
 }
 
 .circle-mark span {
   display: inline-block;
-  font: 700 14px 'Space Grotesk';
   margin: 0;
+  padding: 0;
+  color: inherit;
+  font: inherit;
   line-height: 1;
 }
 
@@ -822,5 +830,10 @@ footer {
     width: 65px;
     height: 65px;
     font-size: 26px;
+    gap: 0;
+  }
+
+  .circle-mark span {
+    font-size: inherit;
   }
 }
