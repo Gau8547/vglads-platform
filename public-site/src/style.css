@@ -301,31 +301,28 @@ a {
   box-shadow: 0 10px 35px #0008;
 }
 
-/* VG CIRCLE LOGO */
+/* VGLADS BRAND LOGO */
 .circle-mark {
   position: absolute;
   left: 0;
   bottom: 45px;
-  width: 75px;
-  height: 75px;
-  aspect-ratio: 1 / 1;
-  border-radius: 50%;
+  width: 150px;
+  height: 65px;
+  border-radius: 14px;
   display: flex;
-  flex-direction: row;
   justify-content: center;
   align-items: center;
-  gap: 0;
-  padding: 0;
+  padding: 0 10px;
   overflow: hidden;
   white-space: nowrap;
   background: linear-gradient(135deg, #a56bff, #56cfff);
   color: #090914;
   font-family: 'Space Grotesk', sans-serif;
-  font-size: 30px;
+  font-size: 23px;
   font-weight: 700;
   line-height: 1;
+  letter-spacing: 1px;
   box-shadow: 0 0 45px #9e58ff66;
-  transform: translateZ(0);
 }
 
 .circle-mark span {
@@ -827,12 +824,17 @@ footer {
   .circle-mark {
     left: 0;
     bottom: 30px;
-    width: 65px;
-    height: 65px;
-    font-size: 26px;
-    gap: 0;
+    width: 130px;
+    height: 55px;
+    font-size: 19px;
+    padding: 0 8px;
   }
 
+  .circle-letter {
+    font-size: 19px;
+    font-weight: 800;
+    letter-spacing: 1px;
+  }
   .circle-mark span {
     font-size: inherit;
   }
